@@ -14,7 +14,6 @@ import math
 from pathlib import Path
 from typing import Any
 
-
 DEFAULT_PARAMETERS: dict[str, Any] = {
     "design_id": "solidworks-bom-extractor-validator-baseline",
     "nominal_load": 1.0,
